@@ -1,4 +1,4 @@
-import requests
+import httpx
 
 customer = {'tenure_months': 90,
             'monthly_charge': 133.3,
@@ -8,7 +8,7 @@ customer = {'tenure_months': 90,
 
 url = 'http://127.0.0.1:8000/predict'
 
-r = requests.post(url, json=customer)
+r = httpx.post(url, json=customer)
 result = r.json()
 
 

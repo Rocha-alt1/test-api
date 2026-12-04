@@ -24,7 +24,7 @@ def test_missing_input(client):
     customer = {
         'tenure_months': 12,
         'monthly_charge': 456.33,
-        'supporty_tickets_90d': 10,
+        'support_tickets_90d': 10,
         'contract_type': 'one_year'
     }
 

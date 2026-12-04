@@ -15,7 +15,7 @@ async def lifespan(app: FastAPI):
     try:
         app.state.model = joblib.load(MODEL_PATH)
     except FileNotFoundError:
-        raise(FileNotFoundError, "Model not found, run train to get it")
+        raise FileNotFoundError("Model not found")
     yield
     del app.state.model
 
