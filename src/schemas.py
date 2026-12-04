@@ -7,7 +7,7 @@ class CustomerFeatures(BaseModel):
     
     tenure_months: int = Field(ge=0, le=120)
     monthly_charge: float = Field(gt=0, le=500)
-    support_tickets_90d: int = Field(gt=0)
+    support_tickets_90d: int = Field(ge=0)
     contract_type: Literal["monthly", "one_year", "two_year"]
     auto_pay: bool
 

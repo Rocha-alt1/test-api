@@ -29,6 +29,9 @@ def test_missing_input(client):
     }
 
     response = client.post('/predict', json=customer)
+    json = response.json()
+    
+    print(f"missing input: {json['detail'][0]['loc'][1]}")
     assert response.status_code == 422
 
 
